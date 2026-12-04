@@ -1,0 +1,21 @@
+{
+  "artifacts": {
+    "findings.json": {
+      "bytes": 13161,
+      "sha256": "17049a750d072e5b689ed3dae8cd8e47f0436f37faa472ff619925708d317a7d"
+    },
+    "report.md": {
+      "bytes": 2166,
+      "sha256": "575918918f9f310b4c3c1b657b88997df5cd1eb86bb94dcc0fae179fd2ac4ef8"
+    }
+  },
+  "created_at": "2026-12-04T11:23:14Z",
+  "engine": "web_tool_review",
+  "engine_module": "cain_a75_engines/webtool/engine.py",
+  "name": "Web Tool Definition Review",
+  "note": "SHA-256 integrity record only. Not a signature, not an attestation, not a certification. For a signed record use KEYSTONE or the CAIN-42 evidence paths.",
+  "schema": "cain42.agentic75.delivery.v1",
+  "signed": false,
+  "sku": "CAIN-A75-049",
+  "status": "DELIVERABLE"
+}
